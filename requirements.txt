@@ -1,0 +1,37 @@
+# Core LlamaIndex
+llama-index
+llama-index-core
+llama-index-llms-groq
+llama-index-embeddings-huggingface
+llama-index-vector-stores-pinecone
+llama-index-storage-docstore-postgres
+
+# Agent
+llama-index-agent-openai
+
+# Vector DB
+pinecone-client
+
+# PostgreSQL
+psycopg2-binary
+sqlalchemy
+
+# LLM
+groq
+
+# Embeddings
+sentence-transformers
+torch
+transformers
+
+# Web Framework
+fastapi
+uvicorn
+
+# Frontend
+streamlit
+
+# Utilities
+python-dotenv
+pydantic
+requests

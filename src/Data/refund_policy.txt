@@ -1,0 +1,52 @@
+SHOPEASY E-COMMERCE - REFUND POLICY
+Version 1.0 | Effective Date: January 2024
+
+1. OVERVIEW
+ShopEasy Refund Policy governs all refund requests from customers.
+Refunds are processed based on product condition, reason for return,
+and time elapsed since purchase.
+
+2. REFUND ELIGIBILITY
+
+2.1 Full Refund (100%)
+- Product not delivered within 7 days of expected delivery date
+- Product delivered in damaged condition with photographic proof
+- Wrong product delivered by ShopEasy
+- Order cancelled before shipment confirmation
+
+2.2 Partial Refund
+- Product used but returned within 7 days: 80% refund
+- Product returned between 8 to 15 days: 50% refund
+- Processing fee of 10% deducted on all partial refunds
+- Original shipping charges are non-refundable in partial refunds
+
+2.3 No Refund
+- Product returned after 15 days of delivery
+- Product damaged due to customer misuse or negligence
+- Digital products and software licenses
+- Customized or personalized products
+
+3. DELAYED ORDER REFUND
+- Order delayed more than 2 days from expected delivery date is eligible for full refund
+- Customer must raise refund request within 48 hours of delay notification
+- Refund processed within 5 to 7 business days after approval
+- Refund credited to original payment method only
+
+4. REFUND PROCESS
+- Login to ShopEasy account and go to My Orders
+- Select order and click Request Refund
+- Upload proof if product is damaged or wrong
+- Refund team reviews request within 24 hours
+- Approval notification sent via email and SMS
+
+5. REFUND TIMELINE
+- UPI and Wallet payments: 1 to 2 business days
+- Debit and Credit card payments: 3 to 5 business days
+- Net banking payments: 5 to 7 business days
+- Cash on Delivery orders: 7 to 10 business days via bank transfer
+
+6. PROCESSING FEE
+- 10% processing fee deducted on all partial refunds
+- No processing fee on full refunds for ShopEasy errors
+- Processing fee calculated on original product price excluding taxes
+- Processing fee is non-negotiable and non-refundable

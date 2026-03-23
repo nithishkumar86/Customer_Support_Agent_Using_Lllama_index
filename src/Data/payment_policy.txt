@@ -1,0 +1,50 @@
+SHOPEASY E-COMMERCE - PAYMENT POLICY
+Version 1.0 | Effective Date: January 2024
+
+1. OVERVIEW
+ShopEasy Payment Policy governs all payment methods, processing fees,
+and transaction rules. This policy connects to Refund Policy
+for processing fee calculations on refunds.
+
+2. ACCEPTED PAYMENT METHODS
+- UPI payments: GPay, PhonePe, Paytm, BHIM UPI
+- Credit cards: Visa, Mastercard, American Express, RuPay
+- Debit cards: all major bank debit cards accepted
+- Net banking: 50 plus major banks supported
+- Cash on Delivery: available for orders below Rs.10000
+- ShopEasy Wallet: instant payment with cashback benefits
+- EMI: available on credit cards for orders above Rs.3000
+
+3. PROCESSING FEE
+- Standard orders: no processing fee on payments
+- Partial refunds: 10% processing fee deducted from refund amount
+- Processing fee calculated on original product price
+- GST of 18% applicable on processing fee amount
+- Processing fee non-refundable under any circumstances
+
+4. CASH ON DELIVERY
+- Available for orders below Rs.10000 only
+- COD charge of Rs.29 applicable per order
+- Exact change preferred at time of delivery
+- COD refunds processed via bank transfer within 7 to 10 days
+- COD not available for express delivery orders
+
+5. EMI POLICY
+- EMI available for 3, 6, 9, and 12 month tenures
+- EMI interest rates: 12% to 18% per annum based on bank
+- No cost EMI available on select products and banks
+- EMI cancellation charges apply if order returned after 30 days
+- EMI refunds processed to credit card within 5 to 7 business days
+
+6. PAYMENT SECURITY
+- All transactions secured with 256-bit SSL encryption
+- OTP verification mandatory for all card transactions above Rs.5000
+- ShopEasy never stores complete card details
+- Suspicious transactions automatically flagged and blocked
+- Report unauthorized transactions within 24 hours to support team
+
+7. FAILED TRANSACTIONS
+- Amount debited but order not placed: auto-refund within 24 hours
+- Payment gateway timeout: retry payment or use alternate method
+- Contact support if refund not received within 48 hours
+- Transaction ID required for all payment dispute resolutions

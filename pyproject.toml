@@ -1,0 +1,29 @@
+[project]
+name = "customer-support-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.135.1",
+    "groq>=1.1.1",
+    "ipykernel>=7.2.0",
+    "llama-index>=0.12.52",
+    "llama-index-agent-openai>=0.4.12",
+    "llama-index-core>=0.12.52.post1",
+    "llama-index-embeddings-huggingface>=0.5.5",
+    "llama-index-llms-groq>=0.3.2",
+    "llama-index-storage-docstore-postgres>=0.3.1",
+    "llama-index-vector-stores-pinecone>=0.6.0",
+    "pinecone-client>=6.0.0",
+    "psycopg2-binary>=2.9.11",
+    "pydantic>=2.12.5",
+    "python-dotenv>=1.2.2",
+    "requests>=2.32.5",
+    "sentence-transformers>=5.3.0",
+    "sqlalchemy>=2.0.48",
+    "streamlit>=1.55.0",
+    "torch>=2.10.0",
+    "transformers>=4.57.6",
+    "uvicorn>=0.42.0",
+]

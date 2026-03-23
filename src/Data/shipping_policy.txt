@@ -1,0 +1,50 @@
+SHOPEASY E-COMMERCE - SHIPPING POLICY
+Version 1.0 | Effective Date: January 2024
+
+1. OVERVIEW
+ShopEasy Shipping Policy governs all delivery operations including
+timelines, charges, delays, and tracking. This policy connects
+directly to the Refund Policy for delayed order compensation.
+
+2. SHIPPING TIMELINES
+
+2.1 Standard Delivery
+- Metro cities: 2 to 3 business days
+- Tier 2 cities: 4 to 5 business days
+- Tier 3 cities and rural areas: 6 to 8 business days
+- Remote locations: 10 to 14 business days
+
+2.2 Express Delivery
+- Metro cities: same day or next day delivery
+- Tier 2 cities: 2 to 3 business days
+- Express delivery charges: Rs.99 for orders below Rs.999
+- Free express delivery for orders above Rs.4999
+
+2.3 Free Standard Delivery
+- All orders above Rs.499 qualify for free standard delivery
+- Orders below Rs.499 shipping charge: Rs.49
+- Free delivery applicable on all categories except furniture
+
+3. DELAY POLICY
+- Order delayed more than 2 days triggers automatic delay notification
+- Customer eligible for full refund as per Refund Policy if delay exceeds 2 days
+- Compensation coupon of Rs.100 provided for delays between 1 to 2 days
+- ShopEasy not responsible for delays due to natural disasters or strikes
+
+4. ORDER TRACKING
+- Tracking link sent via SMS and email after shipment confirmation
+- Real time tracking available on ShopEasy app and website
+- Customer can track order using order ID on My Orders page
+- Delivery agent contact number shared 1 hour before delivery
+
+5. DELIVERY ATTEMPTS
+- Maximum 3 delivery attempts made for each order
+- If all 3 attempts fail order returned to warehouse
+- Customer refunded as per Return Policy after warehouse confirmation
+- Re-delivery request available within 7 days at no extra charge
+
+6. DAMAGED IN TRANSIT
+- Report damaged package to delivery agent immediately
+- Do not accept visibly damaged packages
+- Raise complaint within 24 hours on ShopEasy app with photos
+- Replacement or full refund processed within 3 business days
